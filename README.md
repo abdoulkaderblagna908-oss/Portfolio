@@ -24,17 +24,17 @@ My interests lie at the intersection of software, data, electronics and telecomm
 
 ### Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css](https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css)" /> \</p>
+<p> <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css" alt="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css" /> </p>
 
 ### Data Science & Artificial Intelligence
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=numpy,pytorch,opencv,sklearn,tensorflow](https://skillicons.dev/icons?i=numpy,pytorch,opencv,sklearn,tensorflow)" /> \</p>
+<p>   <img src="https://skillicons.dev/icons?i=numpy,pytorch,opencv,sklearn,tensorflow" alt="https://skillicons.dev/icons?i=numpy,pytorch,opencv,sklearn,tensorflow" /></p>
 
 **Tools and libraries:** NumPy · Pandas · Matplotlib · Scikit-learn · OpenCV · Ultralytics YOLO · SymPy · Jupyter Notebook.
 
 ### Development & Engineering Tools
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,mysql,arduino,latex](https://skillicons.dev/icons?i=git,github,vscode,linux,mysql,arduino,latex)" /> \</p>
+<p>   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,mysql,arduino,latex" alt="https://skillicons.dev/icons?i=git,github,vscode,linux,mysql,arduino,latex" /> \</p>
 
 **Other tools:** Cisco Packet Tracer · Proteus · LTspice · Logisim · Microsoft Office.
 
