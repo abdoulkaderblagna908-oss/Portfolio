@@ -1,10 +1,5 @@
 # 👋 Hi, I'm an Engineering Student | Software Developer | Tech Enthusiast
 
-<p align="center">   <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Computer+Engineering+Student;Telecommunications+Engineering;Data+Science+%26+Machine+Learning;Software+%26+Systems+Engineering;Building+Technology+That+Matters](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=750\&lines=Computer+Engineering+Student;Telecommunications+Engineering;Data+Science+%26+Machine+Learning;Software+%26+Systems+Engineering;Building+Technology+That+Matters)." alt="Typing SVG" /> </p>
-
-\<p align="center">   \<a href="[https://github.com/TON_USERNAME](https://github.com/TON_USERNAME)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="mailto\:TON_EMAIL">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
-
----
 
 ## 🚀 About Me
 
