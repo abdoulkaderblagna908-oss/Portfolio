@@ -244,9 +244,9 @@ My current learning interests include:
 
 ## 📈 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=TON_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=TON_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=TON_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=TON_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">   <img height="165" src="https://github-readme-stats.vercel.app/api?" username=abdoulkaderblagna908-oss&show_icons=true&theme=tokyonight&hide_border=truehttps://github-readme-stats.vercel.app/api?username=abdoulkaderblagna908-oss\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?" username=abdoulkaderblagna908-oss&layout=compact&theme=tokyonight&hide_border=true/> </p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=TON_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=TON_USERNAME\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">  <img src="https://streak-stats.demolab.com?user=abdoulkaderblagna908-oss&theme=tokyonight&hide_border=true" /> </p>
 
 ---
 
@@ -263,6 +263,6 @@ I'm open to:
 
 > Don't just learn technologies. Understand them, experiment with them, build with them, and use them to solve meaningful problems.
 
-\<p align="center">
-&#x20; \<b>Always learning. Always building. Always improving. 🚀\</b>
-\</p>
+<p align="center">
+&#x20; <b>Always learning. Always building. Always improving. 🚀</b>
+</p>
